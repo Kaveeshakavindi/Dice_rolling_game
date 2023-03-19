@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:layout_marginTop="182dp"
+    android:layout_marginBottom="181dp"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/set_maximum_score" />
+
+    <Button
+        android:id="@+id/btn101"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_101" />
+
+    <Button
+        android:id="@+id/btn201"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_201" />
+
+    <Button
+        android:id="@+id/btn301"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_301" />
+
+    <Button
+        android:id="@+id/btn401"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_401" />
+
+    <Button
+        android:id="@+id/btn501"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/_501" />
+
+    <Button
+        android:id="@+id/done"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/done"
+        app:backgroundTint="#B50909" />
+
+
+</LinearLayout>
+

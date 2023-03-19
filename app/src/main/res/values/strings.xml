@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Dice_rolling_game</string>
+    <string name="new_game">New Game</string>
+    <string name="roll_the_die">Roll the die!</string>
+    <string name="about">About</string>
+    <string name="roll">Roll</string>
+    <string name="score">Score</string>
+    <string name="computer">Computer</string>
+    <string name="you">You</string>
+    <string name="rollWin">Roll the dice!</string>
+    <string name="comScore">Computer score:</string>
+    <string name="youScore">Your score:</string>
+    <string name="reroll">REROLL</string>
+    <string name="yourfaceVal">Your dice value:</string>
+    <string name="comfaceValue">Computer dice value:</string>
+    <string name="rerollsLeft">Current Roll: 1</string>
+    <string name="wins">H: 0 / C: 0</string>
+    <string name="setMax">set max score</string>
+    <string name="set_maximum_score">Set Maximum Score</string>
+    <string name="_101">101</string>
+    <string name="_201">201</string>
+    <string name="_301">301</string>
+    <string name="_401">401</string>
+    <string name="_501">501</string>
+    <string name="done">done</string>
+</resources>
